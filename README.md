@@ -11,7 +11,7 @@
 <br/><br/>
 
 ```
-// EOF — DAKIR_v3.0 — AI · AUTOMATION · SECURITY · SYSTEMS
+ AI · AUTOMATION · SECURITY · SYSTEMS
 ```
 
 </div>
